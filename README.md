@@ -1,16 +1,15 @@
-
 <!-- ========================================================= -->
 <!--                 BALA GANESH - PROFILE README               -->
 <!-- ========================================================= -->
 
 <!-- ANIMATED HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1D4ED8,45:60A5FA,100:A78BFA&text=BALA%20GANESH&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20AI%2FML%20ENGINEER&descSize=20&descAlignY=58&animation=fadeIn" alt="Bala Ganesh animated banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1D4ED8,45:60A5FA,100:A78BFA&text=BALA%20GANESH&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20DATA%20SCIENTIST&descSize=20&descAlignY=58&animation=fadeIn" alt="Bala Ganesh animated banner"/>
 </p>
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2200&pause=800&color=2563EB&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+profile!;Aspiring+AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+NLP;Python+%7C+SQL+%7C+DSA;Building+Intelligent+Solutions" alt="Animated typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2200&pause=800&color=2563EB&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+profile!;AI+Engineer+%7C+Data+Scientist;Machine+Learning+%7C+Deep+Learning;Generative+AI+%7C+LLMs+%7C+RAG;Python+%7C+SQL+%7C+DSA;Building+Reliable+Intelligent+Solutions" alt="Animated typing introduction"/>
 </p>
 
 <!-- SOCIAL LINKS -->
@@ -45,13 +44,14 @@ Hello! I'm **Bala Ganesh**, a Computer Science and Engineering graduate from **V
 
 I have hands-on experience in Artificial Intelligence and Machine Learning development, including professional experience as an **AI/ML Developer at PraNaga Private Limited**.
 
-I am interested in building practical intelligent applications and solving real-world problems using AI and Machine Learning.
+I enjoy building reliable, practical AI systems: LLM applications with built-in validation, self-correction and evaluation, plus classical ML models for real business problems.
 
 - 🎓 B.Tech in Computer Science and Engineering — VIT
 - 🤖 AI/ML development experience at PraNaga
-- 🧠 Interested in Machine Learning, Deep Learning and Generative AI
-- 💻 Working with Python, SQL and Data Structures & Algorithms
-- 🔍 Interested in NLP, anomaly detection and intelligent systems
+- 🧠 Machine Learning, Deep Learning, Generative AI and LLM applications
+- 🛡️ Reliability-focused AI: guardrails, validation loops and benchmarking
+- 💻 Python, SQL and Data Structures & Algorithms
+- 🔍 NLP, document AI, anomaly detection and intelligent systems
 - 📍 Hyderabad, Telangana, India
 
 <br clear="right"/>
@@ -72,6 +72,28 @@ I am interested in building practical intelligent applications and solving real-
   <br/>
   <img src="https://img.shields.io/badge/Data_Structures_&_Algorithms-2563EB?style=for-the-badge" alt="DSA"/>
   <img src="https://img.shields.io/badge/Object_Oriented_Programming-7C3AED?style=for-the-badge" alt="OOP"/>
+</p>
+
+### ✨ Generative AI & LLMs
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" alt="Prompt Engineering"/>
+  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Embeddings-2563EB?style=for-the-badge" alt="Embeddings"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph"/>
+</p>
+
+### 📄 Document AI & Vision
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=opencv&theme=light" alt="OpenCV"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Vision--Language_Models-7C3AED?style=for-the-badge" alt="VLMs"/>
+  <img src="https://img.shields.io/badge/OCR-2563EB?style=for-the-badge" alt="OCR"/>
+  <img src="https://img.shields.io/badge/Layout_Detection-0EA5E9?style=for-the-badge" alt="Layout Detection"/>
 </p>
 
 ### 🤖 Artificial Intelligence & Machine Learning
@@ -98,6 +120,16 @@ I am interested in building practical intelligent applications and solving real-
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
 </p>
 
+### 🗄️ Databases & Vector Stores
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sqlite,postgres&theme=light" alt="SQLite and PostgreSQL"/>
+  <br/>
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
+  <img src="https://img.shields.io/badge/FAISS-2563EB?style=for-the-badge" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=for-the-badge" alt="ChromaDB"/>
+</p>
+
 ### 📊 Data Analysis & Visualization
 
 <p align="center">
@@ -109,11 +141,13 @@ I am interested in building practical intelligent applications and solving real-
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
 </p>
 
-### ⚙️ Tools & Platforms
+### ⚙️ Deployment & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=light" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,vscode&theme=light" alt="Development tools"/>
   <br/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab"/>
   <img src="https://img.shields.io/badge/Wazuh-1674B8?style=for-the-badge" alt="Wazuh"/>
@@ -130,6 +164,48 @@ I am interested in building practical intelligent applications and solving real-
 </p>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛠️ Self-Healing Text-to-SQL & Query Reliability Engine
+
+**Technologies:** Python, LangGraph, Pydantic, DuckDB, FAISS
+
+- Profiles a business database (schema, data types, foreign keys, sample values) and uses FAISS-based schema linking to retrieve only the top-K relevant tables plus similar verified examples.
+- Generates structured, read-only SQL with Pydantic output rules and step-by-step reasoning.
+- Adds an AST security guardrail that blocks DROP, DELETE, UPDATE, INSERT and ALTER, with query timeouts and sandboxed read-only execution.
+- Self-healing loop (max 3 retries) feeds exact database errors and semantic sanity failures (0 rows, all-NULL columns, negative revenue) back to the LLM.
+- Returns the dataframe, a plain-English summary and an execution trace; upvoted queries feed a verified memory store.
+- Evaluation harness on a 50-question Spider/BIRD subset for first-pass accuracy, recovery rate and latency.
+
+<p align="center">
+  <a href="https://github.com/Balaganesh1122/YOUR-REPO">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
+  </a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 Multi-Modal Document Layout & Table Extraction Pipeline
+
+**Technologies:** Python, Docling/Surya, VLM, Pydantic, Streamlit
+
+- Classifies PDF pages (cover, text, form, financial table) and renders them as high-DPI images to skip irrelevant pages.
+- Detects layout blocks and table bounding boxes, then extracts invoices and financial documents into nested Pydantic schemas using a Vision-Language Model.
+- Deterministic validation checks line-item sums, subtotal + tax - discount = total, and date and currency formats.
+- Targeted re-cropping loop re-queries the VLM at higher resolution when a math check fails.
+- Confidence-based routing with a Streamlit human-in-the-loop UI that highlights flagged fields.
+- Evaluation set of 50 labeled documents for field-level F1, table cell accuracy and arithmetic consistency.
+
+<p align="center">
+  <a href="https://github.com/Balaganesh1122/YOUR-REPO">
+    <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View project"/>
+  </a>
+</p>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -179,10 +255,10 @@ I am interested in building practical intelligent applications and solving real-
 
 My areas of interest include:
 
-- Generative AI
-- Natural Language Processing
+- Generative AI and LLM applications
+- Reliable and self-correcting AI systems
+- Document AI and Natural Language Processing
 - Deep Learning
-- Intelligent automation
 - AI-powered cybersecurity
 
 </td>
@@ -259,13 +335,13 @@ September 2021 – July 2025 | CGPA: 7.28/10
 <h2 align="center">🎯 CURRENT GOALS</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=2563EB&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Strengthening+Python+and+DSA;Exploring+Generative+AI+and+NLP;Learning+and+contributing+every+day" alt="Animated goals"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=900&color=2563EB&center=true&vCenter=true&width=650&lines=Building+reliable+AI-powered+applications;Strengthening+Python+and+DSA;Exploring+Generative+AI+and+NLP;Learning+and+contributing+every+day" alt="Animated goals"/>
 </p>
 
-- Build practical AI and Machine Learning applications.
+- Build practical, reliable AI and Machine Learning applications.
 - Strengthen Python programming and DSA.
 - Explore Deep Learning, NLP and Generative AI.
-- Improve model evaluation and implementation skills.
+- Improve model evaluation and benchmarking skills.
 - Contribute to open-source AI projects.
 
 ---
